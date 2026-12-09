@@ -12,6 +12,7 @@
 ### 👨‍💻 About me
 
 - 🎓 Computer Science student focused on software development.
+- 🧑‍💻 Front-End Developer Intern at **Infodad Technologies Pvt. Ltd.**
 - ☕ Completed Java development internship projects with **Oasis Infobyte**.
 - 🌱 Building my skills across Java and full-stack development.
 - 🏦 Planning a **Bank Management System** as my next project.
@@ -31,15 +32,25 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="42" height="42" />
 </p>
 
-### 🚀 Featured projects
+### 💼 Company websites I contribute to
 
-| Project | What it does | Stack |
+As a **Front-End Developer Intern at Infodad Technologies Pvt. Ltd.**, I contribute to these company/client websites. They are company projects, not personal websites.
+
+| Website | Project overview | Project technologies |
 | --- | --- | --- |
-| [DIVA Candles](https://github.com/CHAITANYA9970/divacandels-frontend) | Full-stack product catalogue and inquiry platform with admin tools for bulk orders, inventory, and expenses. | React · TypeScript · Express · MongoDB |
+| [DIVA Candles](https://github.com/CHAITANYA9970/divacandels-frontend) | Product catalogue and inquiry platform with admin workflows for bulk orders, inventory, and expenses. | React · TypeScript |
 | [Janhit Lokshahi Party Website](https://github.com/CHAITANYA9970/frontend) | Bilingual English and Marathi website with a CMS-ready content structure. | Next.js · React · TypeScript · Tailwind CSS |
-| [Online Examination System](https://github.com/CHAITANYA9970/Oasis-InfoByte-Intern-Java-Development-Task4) | Java project completed during the Oasis Infobyte internship. | Java |
+
+### ☕ Java internship projects
+
+| Project | Description | Technology |
+| --- | --- | --- |
+| [Online Examination System](https://github.com/CHAITANYA9970/Oasis-InfoByte-Intern-Java-Development-Task4) | Developed during my Java Development internship at Oasis Infobyte. | Java |
 | [Online Reservation System](https://github.com/CHAITANYA9970/Oasis-InfoByte-Intern-Java-Development-Task1) | Reservation workflow with login, booking, and cancellation modules. | Java |
-| **Bank Management System** *(planned)* | Upcoming project exploring account workflows, transaction history, and banking operations. | Java full stack |
+
+### 🏦 Personal project in planning
+
+**Bank Management System** — a planned Java full-stack project exploring account workflows, transaction history, and banking operations.
 
 ### 📊 GitHub analytics
 
@@ -78,12 +89,6 @@ The overview card includes your public repository count and total repository sta
   <img alt="Repositories ranked by recent commit activity" src="./assets/repositories.light.svg" width="100%" />
 </picture>
 
-### 💻 Language breakdown
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-  <img alt="Programming language breakdown across public repositories" src="./assets/languages.light.svg" width="100%" />
-</picture>
 
 ### 🤝 Connect with me
 
