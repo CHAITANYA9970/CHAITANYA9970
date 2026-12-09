@@ -1,17 +1,8 @@
-<!--
-  Profile README for github.com/CHAITANYA9970
-  GitHub displays this file when it is named README.md in a public repository
-  whose name exactly matches your username.
--->
-
-<h1 align="center">Hi, I'm Chaitanya Mahajan 👋</h1>
+<h1 align="center">Hi 👋, I'm Chaitanya Mahajan</h1>
+<h3 align="center">Computer Science Student | Java Developer | Aspiring Full-Stack Developer</h3>
 
 <p align="center">
-  <strong>Computer Science student · Aspiring Java Full-Stack Developer</strong><br />
-  Building practical software and growing through hands-on projects
-</p>
-
-<p align="center">
+  <a href="https://github.com/CHAITANYA9970">GitHub</a> ·
   <a href="https://www.linkedin.com/in/chaitanya-mahajan-079147271/">LinkedIn</a> ·
   <a href="mailto:chaitanyamahajan9970@gmail.com">Email</a>
 </p>
@@ -20,41 +11,39 @@
 
 ### About me
 
-- ☕ I’m focused on **Java development** and growing my full-stack skills.
-- 💻 I completed Java development internship projects with **Oasis Infobyte**, including an Online Examination System and an Online Reservation System.
-- 🏦 I’m planning a **Bank Management System** as my next full-stack project.
-- 📚 I enjoy learning by building useful projects and improving them step by step.
+- 🎓 Computer Science student with a strong interest in programming and software development.
+- ☕ Completed Java development internship projects with **Oasis Infobyte**.
+- 🌱 Currently learning Java full-stack development.
+- 💬 Ask me about Java, object-oriented programming, and my projects.
 
-### Featured project
+### Projects
 
-#### 🏦 Bank Management System
-
-A planned Java full-stack project inspired by my interest in practical software. The goal is to model everyday banking workflows through a clear, reliable application.
-
-**Planned features:** account management, customer workflows, transaction history, and a straightforward interface.
-
-<!-- Add the repository link and the technologies you actually use when ready. -->
-**Planned stack:** Java · Spring Boot · React · MySQL
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,mysql" alt="Java, Spring Boot, React, and MySQL logos" />
-</p>
-
-[View the project](https://github.com/CHAITANYA9970)
+- 🏦 **Bank Management System** — planned Java full-stack project exploring customer and account workflows, transaction history, and a clear user experience.
+- 📝 **Online Examination System** — developed as part of my Java Development internship at Oasis Infobyte.
+- 🚆 **Online Reservation System** — developed as part of my Java Development internship at Oasis Infobyte.
 
 ### Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,mysql" alt="Java, Spring Boot, React, and MySQL logos" />
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="42" height="42" />
 </p>
 
-*Planned project stack; update these logos to match the technologies you use.*
+### Connect with me
 
-### Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/chaitanya-mahajan-079147271/)
-- ✉️ [Email me](mailto:chaitanyamahajan9970@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/chaitanya-mahajan-079147271/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="36" height="36" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CHAITANYA9970" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" width="36" height="36" />
+  </a>
+</p>
 
 ---
 
-<p align="center"><i>Build with purpose. Learn continuously. Keep improving.</i></p>
+<p align="center"><i>Learning by building, one project at a time.</i></p>
