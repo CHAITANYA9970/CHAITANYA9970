@@ -7,7 +7,8 @@
 <h1 align="center">Hi, I'm Chaitanya Mahajan 👋</h1>
 
 <p align="center">
-  <strong>Java Full-Stack Developer</strong> · Building practical software with clean, thoughtful user experiences
+  <strong>Computer Science student · Aspiring Java Full-Stack Developer</strong><br />
+  Building practical software and growing through hands-on projects
 </p>
 
 <p align="center">
@@ -19,28 +20,35 @@
 
 ### About me
 
-- ☕ I work with **Java** and am growing as a full-stack developer.
-- 🏦 I’m developing a **Bank Management System** to explore real-world banking workflows.
+- ☕ I’m focused on **Java development** and growing my full-stack skills.
+- 💻 I completed Java development internship projects with **Oasis Infobyte**, including an Online Examination System and an Online Reservation System.
+- 🏦 I’m planning a **Bank Management System** as my next full-stack project.
 - 📚 I enjoy learning by building useful projects and improving them step by step.
-- 🤝 Open to connecting, learning, and collaborating on software projects.
 
 ### Featured project
 
 #### 🏦 Bank Management System
 
-A Java full-stack project focused on modeling everyday banking operations through a clear, reliable application.
+A planned Java full-stack project inspired by my interest in practical software. The goal is to model everyday banking workflows through a clear, reliable application.
 
-**Project goals:** account management, customer workflows, transaction history, and a straightforward interface.
+**Planned features:** account management, customer workflows, transaction history, and a straightforward interface.
 
 <!-- Add the repository link and the technologies you actually use when ready. -->
-**Tech:** Java · _Add your backend framework, frontend, and database here_
+**Planned stack:** Java · Spring Boot · React · MySQL
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,mysql" alt="Java, Spring Boot, React, and MySQL logos" />
+</p>
 
 [View the project](https://github.com/CHAITANYA9970)
 
-### Tech I’m working with
+### Technologies
 
-- **Language:** Java
-- **Full-stack:** Add the frameworks and tools you use here (for example, Spring Boot, React, or MySQL)
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,mysql" alt="Java, Spring Boot, React, and MySQL logos" />
+</p>
+
+*Planned project stack; update these logos to match the technologies you use.*
 
 ### Connect
 
