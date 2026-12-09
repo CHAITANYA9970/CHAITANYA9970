@@ -1,0 +1,29 @@
+name: Refresh profile analytics
+
+on:
+  push:
+    paths-ignore:
+      - 'assets/**'
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate self-hosted profile cards
+        uses: seijikohara/profile-cards-action@v1.17.15
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: CHAITANYA9970
+          cards: overview,momentum,contributions,cadence,repositories,languages
+          output-dir: assets
+          themes: light,dark
+          commit: true
